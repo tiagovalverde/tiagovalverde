@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Tiago Valverde, AI Engineer in Toronto">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14191f"/>
+      <stop offset="100%" stop-color="#1d252d"/>
+    </linearGradient>
+    <linearGradient id="route" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f35a43"/>
+      <stop offset="55%" stop-color="#f35a43"/>
+      <stop offset="100%" stop-color="#1d7ad9"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f35a43" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1d7ad9" stop-opacity="0.05"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#7b8794" opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#dots)"/>
+  <circle cx="1080" cy="40" r="220" fill="url(#glow)"/>
+
+  <!-- Route / trail motif -->
+  <path d="M70 286 C 220 250, 300 312, 450 274 S 760 256, 900 288 S 1112 268, 1150 232"
+        fill="none" stroke="#3a4756" stroke-width="2" stroke-linecap="round"/>
+  <path d="M70 286 C 220 250, 300 312, 450 274 S 760 256, 900 288 S 1112 268, 1150 232"
+        fill="none" stroke="url(#route)" stroke-width="3" stroke-linecap="round"
+        stroke-dasharray="1150" stroke-dashoffset="1150">
+    <animate attributeName="stroke-dashoffset" from="1150" to="0" dur="4.8s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="70" cy="286" r="5" fill="#f35a43">
+    <animate attributeName="r" values="4;7;4" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.6;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1150" cy="232" r="4" fill="#1d7ad9">
+    <animate attributeName="r" values="3.5;6;3.5" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.6;1" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Left: identity -->
+  <text x="72" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="13" letter-spacing="4.5" fill="#f35a43">AI ENGINEER · TORONTO</text>
+
+  <text x="70" y="166" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="68" font-weight="800" letter-spacing="-2.2" fill="#ffffff">Tiago Valverde<tspan fill="#f35a43">.</tspan></text>
+
+  <text x="72" y="208" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="21" fill="#c9d1d9">Building practical software, writing it down, and mountain biking.</text>
+
+  <text x="72" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="14" fill="#8b98a5">tiagovalverde.com</text>
+
+  <!-- Right: terminal card -->
+  <g transform="translate(700, 58)">
+    <rect width="430" height="196" rx="12" fill="#0f1419" stroke="#2c3742" stroke-width="1.5"/>
+    <circle cx="24" cy="20" r="5" fill="#f35a43"/>
+    <circle cx="42" cy="20" r="5" fill="#d9a64e"/>
+    <circle cx="60" cy="20" r="5" fill="#63b37a"/>
+    <line x1="0" y1="38" x2="430" y2="38" stroke="#2c3742" stroke-width="1"/>
+
+    <text x="20" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b98a5">
+      <tspan fill="#f35a43">$</tspan> whoami
+    </text>
+    <text x="20" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#e6edf3">tiago.valverde</text>
+
+    <text x="20" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b98a5">
+      <tspan fill="#f35a43">$</tspan> cat now.txt
+    </text>
+    <text x="20" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#e6edf3">AI Engineer in Toronto</text>
+
+    <text x="20" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b98a5">
+      <tspan fill="#1d7ad9">~/</tspan> blog · guide · homelab · bikes
+    </text>
+
+    <rect x="408" y="160" width="8" height="17" fill="#f35a43">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

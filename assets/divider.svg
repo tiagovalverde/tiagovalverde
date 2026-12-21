@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="26" viewBox="0 0 1200 26" role="presentation">
+  <defs>
+    <linearGradient id="divider" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f35a43"/>
+      <stop offset="50%" stop-color="#1d7ad9"/>
+      <stop offset="100%" stop-color="#f35a43"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="13" x2="1200" y2="13" stroke="#2c3742" stroke-width="1"/>
+  <line x1="0" y1="13" x2="1200" y2="13" stroke="url(#divider)" stroke-width="2"
+        stroke-linecap="round" stroke-dasharray="56 1500" stroke-dashoffset="56">
+    <animate attributeName="stroke-dashoffset" from="56" to="-1556" dur="9s" repeatCount="indefinite"/>
+  </line>
+</svg>

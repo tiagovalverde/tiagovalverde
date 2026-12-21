@@ -1,8 +1,59 @@
-# 💫 About Me:
-🔭 **I’m currently working a lot with** Next.js and Spring.  <br>🤩 **Ruby on Rails and Angular** are among my favorite frameworks.  <br>🤝 **I’m looking for help in** expanding my knowledge in data engineering.  <br>📚 **Currently learning about** data engineering and, like everyone else, exploring the world of generative AI.  <br>💬 **Ask me about** programming, cycling, and mountain biking.  <br>⚡️ **Fun fact:** I recently took up woodworking as a hobby.
+<p align="center">
+  <a href="https://www.tiagovalverde.com">
+    <img src="assets/banner.svg" alt="Tiago Valverde, AI Engineer in Toronto" width="100%" />
+  </a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/tiagocvalverde) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/tiagocvalverde/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://twitter.com/tiago_valverde) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@tvalverde) 
+<p align="center">
+  <a href="https://www.tiagovalverde.com">Website</a> ·
+  <a href="https://www.linkedin.com/in/tiagocvalverde/">LinkedIn</a> ·
+  <a href="https://x.com/tiago_valverde">X</a> ·
+  <a href="https://www.instagram.com/tiagocvalverde/">Instagram</a> ·
+  <a href="https://www.youtube.com/@tiago.valverde">YouTube</a>
+</p>
 
-# 💻 Tech Stack:
-![Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Mantine](https://img.shields.io/badge/Mantine-ffffff?style=for-the-badge&logo=Mantine&logoColor=339af0) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
+## Hey, I'm Tiago 👋
+
+I'm an **AI Engineer in Toronto** with **10+ years** in software. I work on making AI-assisted delivery practical: getting agents into the software lifecycle without losing traceability or control.
+
+I write about what I'm learning and building: AI-supported delivery, data platforms, security workflows, and a homelab where I test things.
+
+## 🔭 Recent work
+
+- **AI enablement:** getting agents into the software lifecycle with specs, plans, verification gates, and policy as code. See the **[AI Delivery Guide](https://www.tiagovalverde.com/guides/ai-delivery-guide)** and **[Policy as Code for Agentic Delivery](https://www.tiagovalverde.com/posts/policy-as-code-for-agentic-delivery)**.
+- **Data engineering:** lessons from building a configuration-driven data platform, and what AI agents change about it. Read **[Build the Engine, Not the Pipeline](https://www.tiagovalverde.com/posts/build-the-engine-not-the-pipeline)**.
+- **AI security:** evaluating AI-assisted application-security work and keeping the evidence trail auditable. Read **[Diving into Cybersecurity in the 2026 AI Era](https://www.tiagovalverde.com/posts/cybersecurity-in-the-2026-ai-era)**.
+
+## ✍️ More writing
+
+- **[How I Configured My Beelink S12 Home Server](https://www.tiagovalverde.com/posts/how-i-configured-my-beelink-s12-home-server):** Traefik, Docker, PostgreSQL, persistence, and operations.
+- **[Performance Tracing with Chrome DevTools MCP](https://www.tiagovalverde.com/posts/performance-tracing-with-chrome-devtools-mcp):** tracing a real performance issue with an AI agent.
+
+→ Everything at **[tiagovalverde.com/posts](https://www.tiagovalverde.com/posts)**
+
+## 🛠️ What I've been building
+
+Tools for myself, mostly built over the past year:
+
+- A **personal blog** for writing and sharing what I learn
+- An **offline-first mobile app** to track my day to day
+- A **personal CRM** with a CLI and AI agent integration
+- A **personal finance tracker** with a CLI and AI agent integration
+- A **homelab** hosting all my personal apps
+- **Quick PWA prototypes** for testing ideas fast
+
+## 🧰 Things I work with
+
+- **AI & agents:** agent workflows, MCP, tool use, local models, spec-driven development
+- **Backend & data:** Java, Spring Boot, Python, SQL, PostgreSQL, SQL Server, ETL and integrations
+- **Frontend:** TypeScript, React, Next.js, Angular, Ruby on Rails
+- **Cloud & delivery:** Azure, Docker, Kubernetes, Terraform, GitHub Actions, GitOps
+- **Homelab:** Linux, Docker, Traefik, Tailscale
+- **Networking, security & hosting:** networking, security workflows, hosting my own services and apps
+
+## 📚 Off the clock
+
+- 🚵 **Mountain Biking & Cycling**
+- 🤖 **Having a blast building with AI Agents**
